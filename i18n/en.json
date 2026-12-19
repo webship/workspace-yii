@@ -1,0 +1,13 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, in production mode (`--development` for the debug page, the debug toolbar and the code generator).",
+  "` a Composer command of the app, `--mode production|development` switches the mode, `--logs` shows its log,",
+  "` runs the framework's own console (php yii) in the web container,",
+  "` says what the app is; `--yii-cli",
+  "` sets up webship-js with the Yii step pack; `--run` runs the suite.",
+  "`--composer-script",
+  "`bash cmd-tools-testing.sh",
+  "`bash cmd-tools-yii-cli.sh",
+  "`bash cmd-yii-project.sh",
+  "in a DDEV project of type php with the web docroot (PHP 8.4, MariaDB, each container capped at 1 GB) at https://"
+]

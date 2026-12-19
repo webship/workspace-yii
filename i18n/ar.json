@@ -1,0 +1,15 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "` says what the app is; `--yii-cli": "` يعرض ما هو التطبيق؛ `--yii-cli",
+  "` sets up webship-js with the Yii step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Yii؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`--composer-script": "`--composer-script",
+  "`bash cmd-yii-project.sh": "`bash cmd-yii-project.sh",
+  "`bash cmd-tools-yii-cli.sh": "`bash cmd-tools-yii-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "Yii": "Yii",
+  "A builder for apps of the Yii framework (the official basic template, with the test app and the default accounts), and the framework's own console tool": "منشئ لتطبيقات إطار عمل Yii (القالب الأساسي الرسمي، مع تطبيق الاختبار والحسابات الافتراضية)، وأداة وحدة التحكم الخاصة بإطار العمل نفسه",
+  ".ddev.site, in production mode (`--development` for the debug page, the debug toolbar and the code generator).": ".ddev.site، في وضع الإنتاج (`--development` لصفحة التصحيح وشريط أدوات التصحيح ومولّد الشيفرة).",
+  "` a Composer command of the app, `--mode production|development` switches the mode, `--logs` shows its log,": "` أمر Composer للتطبيق، و`--mode production|development` يبدّل الوضع، و`--logs` يعرض سجلّه،",
+  "` runs the framework's own console (php yii) in the web container,": "` يشغّل وحدة تحكم إطار العمل نفسه (php yii) في حاوية الويب،",
+  "in a DDEV project of type php with the web docroot (PHP 8.4, MariaDB, each container capped at 1 GB) at https://": "في مشروع DDEV من النوع php بجذر الويب web (PHP 8.4 وMariaDB، وكل حاوية محدودة بـ 1 GB) على https://"
+}
